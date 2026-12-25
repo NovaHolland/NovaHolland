@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi all, I'm NovaHolland 🌙
 
-<!--
-**NovaHolland/NovaHolland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Thinking in systems
 
-Here are some ideas to get you started:
+> Code. Coffee. Repeat. Cloud engineer 🙌 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Conversational Indonesian
+
+### When I'm not coding
+
+- Loves drums
+- A firm believer in good documentation
+
+### A few things about me
+
+- 🌱 Learning Korean and Swedish
+- 📍 Based in Nashville, USA
+
+### Random fact
+
+- ⚡ I have a folder called misc that I never open.
